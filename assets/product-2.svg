@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 560" role="img">
+<defs>
+ <linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#061e39"/><stop offset=".45" stop-color="#123c69"/><stop offset=".75" stop-color="#062342"/><stop offset="1" stop-color="#02172c"/></linearGradient>
+ <linearGradient id="cap" x1="0" x2="1"><stop offset="0" stop-color="#e8edf2"/><stop offset=".45" stop-color="#ffffff"/><stop offset=".62" stop-color="#aeb9c6"/><stop offset="1" stop-color="#f7f9fb"/></linearGradient>
+ <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="18" stdDeviation="14" flood-color="#08243e" flood-opacity=".28"/></filter>
+</defs>
+<ellipse cx="210" cy="516" rx="118" ry="21" fill="#0b355c" opacity=".14"/>
+<g filter="url(#shadow)">
+ <rect x="119" y="116" width="182" height="370" rx="39" fill="url(#glass)"/>
+ <rect x="136" y="131" width="149" height="332" rx="25" fill="#0f416f" opacity=".35"/>
+ <rect x="121" y="82" width="178" height="61" rx="14" fill="url(#cap)"/>
+ <rect x="139" y="53" width="142" height="43" rx="16" fill="url(#cap)"/>
+ <rect x="151" y="163" width="118" height="235" rx="14" fill="#fff"/>
+ <rect x="161" y="177" width="98" height="34" rx="6" fill="#f6f9fb" stroke="#0d3157" stroke-width="2"/>
+ <text x="210" y="201" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="21" fill="#0b2d4f">GoReview</text>
+ <text x="210" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="46" fill="#0a2c4e">Dose</text>
+ <text x="210" y="289" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="16" fill="#20b69d">DAILY FORMULA</text>
+ <line x1="166" y1="307" x2="254" y2="307" stroke="#f2bd43" stroke-width="4" stroke-linecap="round"/>
+ <text x="174" y="337" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#24425d">✓ Liver antioxidant support</text>
+ <text x="174" y="361" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#24425d">✓ Cellular detox support</text>
+ <text x="174" y="385" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#24425d">✓ 60 capsules</text>
+ <circle cx="269" cy="373" r="42" fill="none" stroke="#20b69d" stroke-width="12" opacity=".92"/>
+ <path d="M247 372l16 17 36-44" fill="none" stroke="#20b69d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
